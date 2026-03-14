@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteGo - Settings</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-circle-dot"></i>
+                    <span>ByteGo</span>
+                </div>
+            </div>
+           
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-th"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="product.html" class="nav-item">
+                    <i class="fas fa-box"></i>
+                    <span>Product</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-list-check"></i>
+                    <span>Order</span>
+                </a>
+                <a href="customer.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Customer</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Message</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Report & Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <!-- <a href="#" class="nav-item">
+                    <i class="fas fa-robot"></i>
+                    <span>Automation</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-plug"></i>
+                    <span>Integration</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Help Center</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment"></i>
+                    <span>Feedback</span>
+                </a> -->
+                <a href="settings.html" class="nav-item active">
+                    <i class="fas fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-user">
+                <img src="images\user_photo.jpg" alt="User" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">David Agor</div>
+                    <div class="user-email">davidagort@gmail.com</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <h1 class="page-title">Settings</h1>
+                
+                <div class="header-controls">
+                    <button class="header-btn notification-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search something">
+                    </div>
+                    
+                    <button class="header-btn share-btn">
+                        <i class="fas fa-share-nodes"></i>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </header>
+
+            <div class="settings-container">
+                <!-- Settings Tabs -->
+                <div class="settings-tabs">
+                    <button class="settings-tab active" data-tab="profile">
+                        <i class="fas fa-user"></i> Profile
+                    </button>
+                    <button class="settings-tab" data-tab="account">
+                        <i class="fas fa-lock"></i> Account
+                    </button>
+                    <button class="settings-tab" data-tab="preferences">
+                        <i class="fas fa-sliders-h"></i> Preferences
+                    </button>
+                    <button class="settings-tab" data-tab="notifications">
+                        <i class="fas fa-bell"></i> Notifications
+                    </button>
+                    <button class="settings-tab" data-tab="integrations">
+                        <i class="fas fa-plug"></i> Integrations
+                    </button>
+                    <button class="settings-tab" data-tab="billing">
+                        <i class="fas fa-credit-card"></i> Billing
+                    </button>
+                </div>
+
+                <!-- Settings Content -->
+                <div class="settings-content">
+                    <!-- Profile Settings -->
+                    <div class="settings-panel active" id="profile">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Profile Settings</h3>
+                            </div>
+
+                            <div class="profile-section">
+                                <div class="profile-avatar-section">
+                                    <img src="images\user_photo.jpg" alt="Profile" class="profile-avatar">
+                                    <div class="profile-avatar-actions">
+                                        <button class="btn btn-primary btn-sm">
+                                            <i class="fas fa-upload"></i> Upload Photo
+                                        </button>
+                                        <button class="btn btn-light btn-sm">
+                                            <i class="fas fa-trash"></i> Remove
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="profile-form">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label">First Name</label>
+                                                <input type="text" class="form-control" value="David" placeholder="First Name">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="form-group">
+                                                <label class="form-label">Last Name</label>
+                                                <input type="text" class="form-control" value="Agor" placeholder="Last Name">
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" value="davidagort@gmail.com" placeholder="your@email.com">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control" value="+1 (555) 123-4567" placeholder="+1 (555) 000-0000">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" value="Tech Solutions Inc." placeholder="Company Name">
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="form-label">Bio</label>
+                                        <textarea class="form-control" rows="4" placeholder="Tell us about yourself...">Business analyst and dashboard expert with 5+ years of experience in enterprise software.</textarea>
+                                    </div>
+
+                                    <div class="form-actions">
+                                        <button class="btn btn-primary">Save Changes</button>
+                                        <button class="btn btn-light">Cancel</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Account Settings -->
+                    <div class="settings-panel" id="account">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Account Settings</h3>
+                            </div>
+
+                            <div class="account-section">
+                                <div class="account-item">
+                                    <div class="account-info">
+                                        <h4>Change Password</h4>
+                                        <p>Update your password to keep your account secure</p>
+                                    </div>
+                                    <button class="btn btn-light btn-sm">Change</button>
+                                </div>
+
+                                <div class="account-item">
+                                    <div class="account-info">
+                                        <h4>Two-Factor Authentication</h4>
+                                        <p>Add an extra layer of security to your account</p>
+                                    </div>
+                                    <div class="toggle-switch">
+                                        <input type="checkbox" id="twoFactor" checked>
+                                        <label for="twoFactor"></label>
+                                    </div>
+                                </div>
+
+                                <div class="account-item">
+                                    <div class="account-info">
+                                        <h4>Login Activity</h4>
+                                        <p>View your recent login history and sessions</p>
+                                    </div>
+                                    <button class="btn btn-light btn-sm">View</button>
+                                </div>
+
+                                <div class="account-item">
+                                    <div class="account-info">
+                                        <h4>Connected Devices</h4>
+                                        <p>Manage your devices and active sessions</p>
+                                    </div>
+                                    <button class="btn btn-light btn-sm">Manage</button>
+                                </div>
+
+                                <div class="account-item danger">
+                                    <div class="account-info">
+                                        <h4>Delete Account</h4>
+                                        <p>Permanently delete your account and all data</p>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="settings-panel" id="preferences">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Preferences</h3>
+                            </div>
+
+                            <div class="preferences-section">
+                                <div class="pref-item">
+                                    <div class="pref-info">
+                                        <h4>Theme</h4>
+                                        <p>Choose your preferred color scheme</p>
+                                    </div>
+                                    <select class="form-select">
+                                        <option selected>Light</option>
+                                        <option>Dark</option>
+                                        <option>Auto</option>
+                                    </select>
+                                </div>
+
+                                <div class="pref-item">
+                                    <div class="pref-info">
+                                        <h4>Language</h4>
+                                        <p>Select your preferred language</p>
+                                    </div>
+                                    <select class="form-select">
+                                        <option selected>English</option>
+                                        <option>Spanish</option>
+                                        <option>French</option>
+                                        <option>German</option>
+                                    </select>
+                                </div>
+
+                                <div class="pref-item">
+                                    <div class="pref-info">
+                                        <h4>Timezone</h4>
+                                        <p>Set your timezone for reports and scheduling</p>
+                                    </div>
+                                    <select class="form-select">
+                                        <option selected>EST (Eastern Standard Time)</option>
+                                        <option>CST (Central Standard Time)</option>
+                                        <option>MST (Mountain Standard Time)</option>
+                                        <option>PST (Pacific Standard Time)</option>
+                                    </select>
+                                </div>
+
+                                <div class="pref-item">
+                                    <div class="pref-info">
+                                        <h4>Date Format</h4>
+                                        <p>Choose your preferred date format</p>
+                                    </div>
+                                    <select class="form-select">
+                                        <option selected>MM/DD/YYYY</option>
+                                        <option>DD/MM/YYYY</option>
+                                        <option>YYYY-MM-DD</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Notifications -->
+                    <div class="settings-panel" id="notifications">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Notification Preferences</h3>
+                            </div>
+
+                            <div class="notifications-section">
+                                <div class="notif-group">
+                                    <h4>Email Notifications</h4>
+                                    <div class="notif-item">
+                                        <div class="notif-info">
+                                            <h5>Product Updates</h5>
+                                            <p>Get notified about new features and updates</p>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" id="productUpdates" checked>
+                                            <label for="productUpdates"></label>
+                                        </div>
+                                    </div>
+                                    <div class="notif-item">
+                                        <div class="notif-info">
+                                            <h5>Sales Alerts</h5>
+                                            <p>Receive alerts for important sales events</p>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" id="salesAlerts" checked>
+                                            <label for="salesAlerts"></label>
+                                        </div>
+                                    </div>
+                                    <div class="notif-item">
+                                        <div class="notif-info">
+                                            <h5>Weekly Reports</h5>
+                                            <p>Receive weekly summary reports</p>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" id="weeklyReports" checked>
+                                            <label for="weeklyReports"></label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="notif-group">
+                                    <h4>Push Notifications</h4>
+                                    <div class="notif-item">
+                                        <div class="notif-info">
+                                            <h5>Order Updates</h5>
+                                            <p>Get push notifications for order updates</p>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" id="orderUpdates">
+                                            <label for="orderUpdates"></label>
+                                        </div>
+                                    </div>
+                                    <div class="notif-item">
+                                        <div class="notif-info">
+                                            <h5>Security Alerts</h5>
+                                            <p>Receive security and account alerts</p>
+                                        </div>
+                                        <div class="toggle-switch">
+                                            <input type="checkbox" id="securityAlerts" checked>
+                                            <label for="securityAlerts"></label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-actions">
+                                    <button class="btn btn-primary">Save Preferences</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Integrations -->
+                    <div class="settings-panel" id="integrations">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Integrations</h3>
+                            </div>
+
+                            <div class="integrations-section">
+                                <div class="integration-item connected">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fab fa-slack"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>Slack</h4>
+                                        <p>Connected</p>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm">Disconnect</button>
+                                </div>
+
+                                <div class="integration-item connected">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fab fa-google"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>Google Analytics</h4>
+                                        <p>Connected</p>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm">Disconnect</button>
+                                </div>
+
+                                <div class="integration-item">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fab fa-stripe"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>Stripe</h4>
+                                        <p>Not connected</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">Connect</button>
+                                </div>
+
+                                <div class="integration-item">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fab fa-github"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>GitHub</h4>
+                                        <p>Not connected</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">Connect</button>
+                                </div>
+
+                                <div class="integration-item connected">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fas fa-cloud"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>Dropbox</h4>
+                                        <p>Connected</p>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm">Disconnect</button>
+                                </div>
+
+                                <div class="integration-item">
+                                    <div class="integration-icon" style="background-color: #f3f4f6;">
+                                        <i class="fab fa-aws"></i>
+                                    </div>
+                                    <div class="integration-info">
+                                        <h4>AWS</h4>
+                                        <p>Not connected</p>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm">Connect</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Billing -->
+                    <div class="settings-panel" id="billing">
+                        <div class="card content-card">
+                            <div class="card-header-custom">
+                                <h3 class="card-title">Billing Information</h3>
+                            </div>
+
+                            <div class="billing-section">
+                                <div class="billing-item">
+                                    <h4>Current Plan</h4>
+                                    <div class="plan-card">
+                                        <div class="plan-info">
+                                            <h5>Professional</h5>
+                                            <p>$99 per month</p>
+                                        </div>
+                                        <div class="plan-features">
+                                            <p><i class="fas fa-check" style="color: var(--success-color);"></i> Unlimited users</p>
+                                            <p><i class="fas fa-check" style="color: var(--success-color);"></i> Advanced analytics</p>
+                                            <p><i class="fas fa-check" style="color: var(--success-color);"></i> Priority support</p>
+                                            <p><i class="fas fa-check" style="color: var(--success-color);"></i> Custom integrations</p>
+                                        </div>
+                                        <button class="btn btn-primary btn-sm">Upgrade Plan</button>
+                                    </div>
+                                </div>
+
+                                <div class="billing-item">
+                                    <h4>Billing History</h4>
+                                    <div class="billing-table">
+                                        <div class="billing-row">
+                                            <div class="billing-date">Mar 14, 2024</div>
+                                            <div class="billing-desc">Professional Plan - Monthly</div>
+                                            <div class="billing-amount">$99.00</div>
+                                        </div>
+                                        <div class="billing-row">
+                                            <div class="billing-date">Feb 14, 2024</div>
+                                            <div class="billing-desc">Professional Plan - Monthly</div>
+                                            <div class="billing-amount">$99.00</div>
+                                        </div>
+                                        <div class="billing-row">
+                                            <div class="billing-date">Jan 14, 2024</div>
+                                            <div class="billing-desc">Professional Plan - Monthly</div>
+                                            <div class="billing-amount">$99.00</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="billing-item">
+                                    <h4>Payment Method</h4>
+                                    <div class="payment-card">
+                                        <i class="fab fa-cc-visa"></i>
+                                        <span>Visa ending in 4242</span>
+                                        <button class="btn btn-light btn-sm">Update</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Settings tab switching
+        document.querySelectorAll('.settings-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                const tabName = this.getAttribute('data-tab');
+                
+                // Remove active class from all tabs
+                document.querySelectorAll('.settings-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.settings-panel').forEach(p => p.classList.remove('active'));
+                
+                // Add active class to clicked tab
+                this.classList.add('active');
+                document.getElementById(tabName).classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

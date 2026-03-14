@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteGo - Customers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-circle-dot"></i>
+                    <span>ByteGo</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="index.html" class="nav-item">
+                    <i class="fas fa-th"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="product.html" class="nav-item">
+                    <i class="fas fa-box"></i>
+                    <span>Product</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-list-check"></i>
+                    <span>Order</span>
+                </a>
+                <a href="customer.html" class="nav-item active">
+                    <i class="fas fa-users"></i>
+                    <span>Customer</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Message</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Report & Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <!-- <a href="#" class="nav-item">
+                    <i class="fas fa-robot"></i>
+                    <span>Automation</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-plug"></i>
+                    <span>Integration</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Help Center</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment"></i>
+                    <span>Feedback</span>
+                </a> -->
+                <a href="settings.html" class="nav-item">
+                    <i class="fas fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-user">
+                <img src="images\user_photo.jpg" alt="User" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">David Agor</div>
+                    <div class="user-email">davidagort@gmail.com</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <h1 class="page-title">Customer</h1>
+                
+                <div class="header-controls">
+                    <button class="header-btn notification-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search something">
+                    </div>
+                    
+                    <button class="header-btn share-btn">
+                        <i class="fas fa-share-nodes"></i>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Customer Controls -->
+            <div class="page-controls">
+                <button class="btn btn-primary btn-sm">
+                    <i class="fas fa-plus"></i> Add Customer
+                </button>
+                <div class="control-group">
+                    <button class="btn btn-light btn-sm">
+                        <i class="fas fa-filter"></i> Filter
+                    </button>
+                    <button class="btn btn-dark btn-sm">
+                        <i class="fas fa-download"></i> Export
+                    </button>
+                </div>
+            </div>
+
+            <!-- Customer Stats -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">Total Customers</span>
+                        <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                    <div class="stat-value">12,485</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>18.4% from last month</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">Active Customers</span>
+                        <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                    <div class="stat-value">9,124</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>12.3% increase</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">New This Month</span>
+                        <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                    <div class="stat-value">856</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>24.5% growth</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <span class="stat-label">Avg Customer Value</span>
+                        <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                    </div>
+                    <div class="stat-value">$1,245</div>
+                    <div class="stat-change positive">
+                        <i class="fas fa-arrow-up"></i>
+                        <span>9.8% increase</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Analytics Row -->
+            <div class="row g-4">
+                <!-- Customer Segmentation -->
+                <div class="col-lg-6">
+                    <div class="card content-card">
+                        <div class="card-header-custom">
+                            <h3 class="card-title">Customer Segmentation</h3>
+                            <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                        </div>
+                        <div class="segmentation-list">
+                            <div class="segment-item">
+                                <div class="segment-info">
+                                    <div class="segment-label">Premium</div>
+                                    <div class="segment-count">2,145 customers</div>
+                                </div>
+                                <div class="segment-value">17.2%</div>
+                                <div class="segment-bar">
+                                    <div class="segment-progress" style="width: 17.2%; background-color: var(--primary-color);"></div>
+                                </div>
+                            </div>
+                            <div class="segment-item">
+                                <div class="segment-info">
+                                    <div class="segment-label">Standard</div>
+                                    <div class="segment-count">5,630 customers</div>
+                                </div>
+                                <div class="segment-value">45.1%</div>
+                                <div class="segment-bar">
+                                    <div class="segment-progress" style="width: 45.1%; background-color: var(--secondary-color);"></div>
+                                </div>
+                            </div>
+                            <div class="segment-item">
+                                <div class="segment-info">
+                                    <div class="segment-label">Basic</div>
+                                    <div class="segment-count">3,210 customers</div>
+                                </div>
+                                <div class="segment-value">25.7%</div>
+                                <div class="segment-bar">
+                                    <div class="segment-progress" style="width: 25.7%; background-color: var(--success-color);"></div>
+                                </div>
+                            </div>
+                            <div class="segment-item">
+                                <div class="segment-info">
+                                    <div class="segment-label">Inactive</div>
+                                    <div class="segment-count">1,500 customers</div>
+                                </div>
+                                <div class="segment-value">12.0%</div>
+                                <div class="segment-bar">
+                                    <div class="segment-progress" style="width: 12.0%; background-color: var(--danger-color);"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Geographic Distribution -->
+                <div class="col-lg-6">
+                    <div class="card content-card">
+                        <div class="card-header-custom">
+                            <h3 class="card-title">Geographic Distribution</h3>
+                            <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                        </div>
+                        <div class="geographic-list">
+                            <div class="geo-item">
+                                <div class="geo-info">
+                                    <i class="fas fa-map-pin"></i>
+                                    <div>
+                                        <div class="geo-country">United States</div>
+                                        <div class="geo-count">4,850 customers</div>
+                                    </div>
+                                </div>
+                                <div class="geo-percentage">38.8%</div>
+                            </div>
+                            <div class="geo-item">
+                                <div class="geo-info">
+                                    <i class="fas fa-map-pin"></i>
+                                    <div>
+                                        <div class="geo-country">Canada</div>
+                                        <div class="geo-count">2,145 customers</div>
+                                    </div>
+                                </div>
+                                <div class="geo-percentage">17.2%</div>
+                            </div>
+                            <div class="geo-item">
+                                <div class="geo-info">
+                                    <i class="fas fa-map-pin"></i>
+                                    <div>
+                                        <div class="geo-country">United Kingdom</div>
+                                        <div class="geo-count">1,890 customers</div>
+                                    </div>
+                                </div>
+                                <div class="geo-percentage">15.1%</div>
+                            </div>
+                            <div class="geo-item">
+                                <div class="geo-info">
+                                    <i class="fas fa-map-pin"></i>
+                                    <div>
+                                        <div class="geo-country">Australia</div>
+                                        <div class="geo-count">1,420 customers</div>
+                                    </div>
+                                </div>
+                                <div class="geo-percentage">11.4%</div>
+                            </div>
+                            <div class="geo-item">
+                                <div class="geo-info">
+                                    <i class="fas fa-map-pin"></i>
+                                    <div>
+                                        <div class="geo-country">Others</div>
+                                        <div class="geo-count">2,180 customers</div>
+                                    </div>
+                                </div>
+                                <div class="geo-percentage">17.5%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Customer Table -->
+            <div class="card content-card">
+                <div class="card-header-custom">
+                    <h3 class="card-title">All Customers</h3>
+                    <button class="stat-menu"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+
+                <div class="table-controls">
+                    <div class="search-box-table">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search customers...">
+                    </div>
+                    <div class="control-group">
+                        <button class="btn btn-light btn-sm">
+                            <i class="fas fa-filter"></i> Filter
+                        </button>
+                        <button class="btn btn-dark btn-sm">
+                            <i class="fas fa-download"></i> Export
+                        </button>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="custom-table">
+                        <thead>
+                            <tr>
+                                <th><input type="checkbox"></th>
+                                <th>Customer ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Location</th>
+                                <th>Total Orders</th>
+                                <th>Total Spent</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>CUST001</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/32?img=2" alt="Customer" class="customer-avatar">
+                                        <span>Sarah Johnson</span>
+                                    </div>
+                                </td>
+                                <td>sarah.j@email.com</td>
+                                <td>New York, USA</td>
+                                <td>24</td>
+                                <td>$4,850</td>
+                                <td><span class="status-badge active">Premium</span></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>CUST002</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/32?img=3" alt="Customer" class="customer-avatar">
+                                        <span>Michael Chen</span>
+                                    </div>
+                                </td>
+                                <td>m.chen@email.com</td>
+                                <td>Toronto, Canada</td>
+                                <td>18</td>
+                                <td>$2,145</td>
+                                <td><span class="status-badge active">Standard</span></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>CUST003</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/32?img=4" alt="Customer" class="customer-avatar">
+                                        <span>Emma Williams</span>
+                                    </div>
+                                </td>
+                                <td>emma.w@email.com</td>
+                                <td>London, UK</td>
+                                <td>12</td>
+                                <td>$1,890</td>
+                                <td><span class="status-badge active">Standard</span></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>CUST004</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/32?img=5" alt="Customer" class="customer-avatar">
+                                        <span>James Anderson</span>
+                                    </div>
+                                </td>
+                                <td>j.anderson@email.com</td>
+                                <td>Sydney, Australia</td>
+                                <td>8</td>
+                                <td>$1,245</td>
+                                <td><span class="status-badge">Basic</span></td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td>CUST005</td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://i.pravatar.cc/32?img=6" alt="Customer" class="customer-avatar">
+                                        <span>Lisa Martinez</span>
+                                    </div>
+                                </td>
+                                <td>lisa.m@email.com</td>
+                                <td>Miami, USA</td>
+                                <td>32</td>
+                                <td>$6,420</td>
+                                <td><span class="status-badge active">Premium</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination-custom">
+                    <span class="pagination-info">Showing 1 to 5 of 12,485 customers</span>
+                    <div class="pagination-controls">
+                        <button class="pagination-btn" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="pagination-btn active">1</button>
+                        <button class="pagination-btn">2</button>
+                        <button class="pagination-btn">3</button>
+                        <button class="pagination-btn"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

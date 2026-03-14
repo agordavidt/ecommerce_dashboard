@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ByteGo - Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-circle-dot"></i>
+                    <span>ByteGo</span>
+                </div>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-th"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="product.html" class="nav-item">
+                    <i class="fas fa-box"></i>
+                    <span>Product</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-list-check"></i>
+                    <span>Order</span>
+                </a>
+                <a href="customer.html" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Customer</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment-dots"></i>
+                    <span>Message</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Report & Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Email</span>
+                </a>
+                <!-- <a href="#" class="nav-item">
+                    <i class="fas fa-robot"></i>
+                    <span>Automation</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-plug"></i>
+                    <span>Integration</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-headset"></i>
+                    <span>Help Center</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-comment"></i>
+                    <span>Feedback</span>
+                </a> -->
+                <a href="settings.html" class="nav-item">
+                    <i class="fas fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-user">
+                <img src="images\user_photo.jpg" alt="User" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">David Agor</div>
+                    <div class="user-email">davidagort@gmail.com</div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="top-header">
+                <h1 class="page-title">Dashboard</h1>
+                
+                <div class="header-controls">
+                    <button class="header-btn notification-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search something">
+                    </div>
+                    
+                    <button class="header-btn share-btn">
+                        <i class="fas fa-share-nodes"></i>
+                        <span>Share</span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Controls -->
+            <div class="dashboard-controls">
+                <button class="control-btn">
+                    <i class="fas fa-sliders-h"></i>
+                    <span>Customize Widget</span>
+                </button>
+                
+                <div class="control-info">
+                    <span class="last-update">
+                        <i class="fas fa-history"></i>
+                        Last update 24 minutes ago
+                    </span>
+                </div>
+
+                <div class="control-buttons">
+                    <div class="dropdown">
+                        <button class="btn btn-dropdown" type="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-download"></i>
+                            <span>Imports</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Import CSV</a></li>
+                            <li><a class="dropdown-item" href="#">Import Excel</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="dropdown">
+                        <button class="btn btn-dropdown btn-dark" type="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-upload"></i>
+                            <span>Exports</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Export CSV</a></li>
+                            <li><a class="dropdown-item" href="#">Export PDF</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h3>Total Revenue</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="stat-value">$127,928</div>
+                    <div class="stat-footer">
+                        <span class="stat-label">Than last week</span>
+                        <span class="stat-trend positive">
+                            <i class="fas fa-arrow-up"></i>
+                            2.8%
+                        </span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h3>Total Product Sold</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="stat-value">3,722</div>
+                    <div class="stat-footer">
+                        <span class="stat-label">Than last week</span>
+                        <span class="stat-trend positive">
+                            <i class="fas fa-arrow-up"></i>
+                            2.4%
+                        </span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h3>Total Sales</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="stat-value">$217,027</div>
+                    <div class="stat-footer">
+                        <span class="stat-label">Than last week</span>
+                        <span class="stat-trend negative">
+                            <i class="fas fa-arrow-down"></i>
+                            2.9%
+                        </span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <h3>Total Customers</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    <div class="stat-value">7,273</div>
+                    <div class="stat-footer">
+                        <span class="stat-label">Than last week</span>
+                        <span class="stat-trend positive">
+                            <i class="fas fa-arrow-up"></i>
+                            2.1%
+                        </span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts Section -->
+            <div class="charts-section">
+                <!-- Revenue and Expenses Chart -->
+                <div class="chart-card">
+                    <div class="card-header">
+                        <h3>Revenue and Expenses</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+                    
+                    <div class="chart-metrics">
+                        <div class="metric">
+                            <div class="metric-indicator" style="background-color: #ec4899;"></div>
+                            <div class="metric-label">Revenue</div>
+                            <div class="metric-value">$3,342</div>
+                            <div class="metric-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                3.4%
+                            </div>
+                            <div class="metric-period">Than last period</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-indicator" style="background-color: #0ea5e9;"></div>
+                            <div class="metric-label">Expenses</div>
+                            <div class="metric-value">$3,029</div>
+                            <div class="metric-change positive">
+                                <i class="fas fa-arrow-up"></i>
+                                1.2%
+                            </div>
+                            <div class="metric-period">Than last period</div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Performance Section -->
+                <div class="performance-section">
+                    <div class="perf-header">
+                        <h3>Performance</h3>
+                        <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                    </div>
+
+                    <!-- Product Sales -->
+                    <div class="perf-card">
+                        <div class="perf-title">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span>Product Sales</span>
+                        </div>
+                        <div class="perf-status">Sales target achieved!</div>
+                        <div class="perf-value">$367K</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%; background-color: #10b981;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Team KPI -->
+                    <div class="perf-card">
+                        <div class="perf-title">
+                            <i class="fas fa-people-group"></i>
+                            <span>Team KPI</span>
+                        </div>
+                        <div class="perf-status">KPI target achieved!</div>
+                        <div class="perf-value">64%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 64%; background-color: #ec4899;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Customer Satisfaction -->
+                    <div class="perf-card">
+                        <div class="perf-title">
+                            <i class="fas fa-thumbs-up"></i>
+                            <span>Customer Satisfaction</span>
+                        </div>
+                        <div class="perf-status">Customers are very satisfied!</div>
+                        <div class="perf-value">89%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 89%; background-color: #0ea5e9;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sales Deals Table -->
+            <div class="sales-deals">
+                <div class="deals-header">
+                    <h3>Sales Deals</h3>
+                    <button class="btn-menu"><i class="fas fa-ellipsis-v"></i></button>
+                </div>
+
+                <div class="deals-controls">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search something">
+                    </div>
+                    
+                    <div class="deals-buttons">
+                        <button class="filter-btn">
+                            <i class="fas fa-filter"></i>
+                            <span>Filter</span>
+                        </button>
+                        <div class="dropdown">
+                            <button class="btn btn-dropdown btn-dark" type="button" data-bs-toggle="dropdown">
+                                <i class="fas fa-upload"></i>
+                                <span>Exports</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Export CSV</a></li>
+                                <li><a class="dropdown-item" href="#">Export PDF</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <table class="deals-table">
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox"></th>
+                            <th>ID Deal</th>
+                            <th>Customer Name</th>
+                            <th>Customer Email</th>
+                            <th>Product/Service</th>
+                            <th>Deal Value</th>
+                            <th>Close Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>FA122170</td>
+                            <td>
+                                <div class="customer-cell">
+                                    <img src="https://i.pravatar.cc/32?img=2" alt="Mira" class="customer-avatar">
+                                    <span>Mira Torff</span>
+                                </div>
+                            </td>
+                            <td>miratorf@gmail.com</td>
+                            <td>Software Service</td>
+                            <td>$968.45</td>
+                            <td>29 Oct 2025</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>FA128272</td>
+                            <td>
+                                <div class="customer-cell">
+                                    <span class="customer-initial">JS</span>
+                                    <span>John Smith</span>
+                                </div>
+                            </td>
+                            <td>smithjo@gmail.com</td>
+                            <td>Software Service</td>
+                            <td>$1,228.20</td>
+                            <td>28 Oct 2025</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>FA127829</td>
+                            <td>
+                                <div class="customer-cell">
+                                    <img src="https://i.pravatar.cc/32?img=3" alt="Simon" class="customer-avatar">
+                                    <span>Simon Joe</span>
+                                </div>
+                            </td>
+                            <td>josimon@gmail.com</td>
+                            <td>Software Service</td>
+                            <td>$1,928.90</td>
+                            <td>28 Oct 2025</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
