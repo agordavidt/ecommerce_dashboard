@@ -1,1 +1,1 @@
-![Dashboard Screenshot](images/user_photo.jpg)
+![Dashboard Screenshot](images/dashboard.png)
