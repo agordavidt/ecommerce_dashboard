@@ -1,0 +1,1 @@
+![Dashboard Screenshot](images/user_photo.jpg)
